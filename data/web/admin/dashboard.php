@@ -14,6 +14,11 @@ if (!isset($_SESSION['gal']) && $license_cache = $redis->Get('LICENSE_STATUS_CAC
   $_SESSION['gal'] = json_decode($license_cache, true);
 }
 
+$js_minifier->add('/web/js/build/004-datatables.js');
+$js_minifier->add('/web/js/build/007-chart.js');
+$js_minifier->add('/web/js/build/008-chartjs-plugin-datalabels.js');
+$js_minifier->add('/web/js/build/012-markdown-it.min.js');
+$js_minifier->add('/web/js/build/003-bootstrap-select.js');
 $js_minifier->add('/web/js/site/dashboard.js');
 
 // vmail df

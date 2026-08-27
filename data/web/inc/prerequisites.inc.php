@@ -331,6 +331,21 @@ foreach ($css_dir as $css_file) {
   $css_minifier->add('/web/css/build/' . $css_file);
 }
 // minify js build files
+// Page-specific component libraries (tables, enhanced selects, sliders) are
+// not part of every page's bundle: pages that use them register them below
+// (next to their site JS), so pages like the login screen do not pay for them.
+$js_page_libs = array(
+  '002-slider.min.js',
+  '003-bootstrap-select.js',
+  '004-datatables.js',
+  '006-formcache.min.js', // referenced by no page; kept for optional custom use
+  '007-chart.js',
+  '008-chartjs-plugin-datalabels.js',
+  '012-markdown-it.min.js',
+);
 foreach ($js_dir as $js_file) {
+  if (in_array($js_file, $js_page_libs, true)) {
+    continue;
+  }
   $js_minifier->add('/web/js/build/' . $js_file);
 }

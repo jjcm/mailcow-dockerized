@@ -25,6 +25,9 @@ $template_data = [
   'lang_datatables' => json_encode($lang['datatables']),
 ];
 
+$js_minifier->add('/web/js/build/002-slider.min.js');
+$js_minifier->add('/web/js/build/004-datatables.js');
+$js_minifier->add('/web/js/build/003-bootstrap-select.js');
 $js_minifier->add('/web/js/site/user.js');
 $js_minifier->add('/web/js/site/pwgen.js');
 

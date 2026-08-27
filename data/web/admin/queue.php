@@ -5,6 +5,8 @@ require_once $_SERVER['DOCUMENT_ROOT'] . '/inc/triggers.admin.inc.php';
 protect_route(['admin']);
 
 require_once $_SERVER['DOCUMENT_ROOT'] . '/inc/header.inc.php';
+$js_minifier->add('/web/js/build/004-datatables.js');
+$js_minifier->add('/web/js/build/003-bootstrap-select.js');
 $js_minifier->add('/web/js/site/queue.js');
 $_SESSION['return_to'] = $_SERVER['REQUEST_URI'];
 
