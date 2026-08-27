@@ -338,6 +338,10 @@ $js_page_libs = array(
   '002-slider.min.js',
   '003-bootstrap-select.js',
   '004-datatables.js',
+  '006-formcache.min.js', // referenced by no page; kept for optional custom use
+  '007-chart.js',
+  '008-chartjs-plugin-datalabels.js',
+  '012-markdown-it.min.js',
 );
 foreach ($js_dir as $js_file) {
   if (in_array($js_file, $js_page_libs, true)) {
