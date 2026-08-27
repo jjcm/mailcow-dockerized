@@ -225,6 +225,8 @@ else {
   $template_data['access_denied'] = true;
 }
 
+$js_minifier->add('/web/js/build/004-datatables.js');
+$js_minifier->add('/web/js/build/003-bootstrap-select.js');
 $js_minifier->add('/web/js/site/edit.js');
 $js_minifier->add('/web/js/site/pwgen.js');
 
